@@ -1,3 +1,22 @@
+# Summary
+
+The web application will consist of a web page where pet owners will be able to point their pets to tournaments created by the administrators of the website, who are responsible for publishing the information of the tournaments and the fields where they are held, pets can They are assigned to guides so that their owners can request to participate in tournaments and administrators can create judge users so that they can publish the assessment that each participating pet has had in each tournament so that when it has finished a ranking with the three pets with the highest score will be published.# 
+
+
+# New entities involved
+
+Tournamentes
+Applications
+Fields
+Reports
+Categories
+
+### New roles
+
+Administrator
+Jugde
+Guide
+
 
 ## User Story 1 
 As an Administrator, I want to be able to create a tournament so that the owners users can apply for participe in new tournaments .
