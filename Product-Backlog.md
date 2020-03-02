@@ -6,7 +6,7 @@ Sprint 1 will begin on March 2 and end on March 30. The work team will be divide
 
 | Member full name  | Rol  | Assigned to subgroup  |
 |---|---|---|
-|  Manuel Ales Rodriguez | Developer  | Number 1º  |
+|  Manuel Ales Rodríguez | Developer  | Number 1º  |
 |  Alejandro Barranco Castro | Developer    | Number 2º |
 |  Guillermo Garrido Jiménez | Project Manager  |  Number 1º |
 |   Joaquín González Castellano | Developer    | Number 1º  |
@@ -14,22 +14,22 @@ Sprint 1 will begin on March 2 and end on March 30. The work team will be divide
 
 ## Stories assigned to subgroup 1
 
-* User Story 1 Create tournaments
-* User Story 7 Assign judges to tournaments
-* User Story 8 List all applications 
-* User Story 9 Update applications 
-* User Story 11 List all tournaments
-* User Story 12 List active tournaments
-* User Story 13 Create applications
+* User Story 1 Create tournaments (Administrator)
+* User Story 7 Assign judges to tournaments (Administrator)
+* User Story 8 List all applications (Administrator) 
+* User Story 9 Update applications (Administrator) 
+* User Story 11 List all tournaments (Administrator)
+* User Story 12 List active tournaments (Owner)
+* User Story 13 Create applications (Owner)
 * User Story 14 List applications (Owner)
 * User Story 19 List assigned tournaments (Jugde)
 
 ## Stories assigned to subgroup 2
 
-* User Story 2 Create categories
-* User Story 3 List categories
-* User Story 4 Create fields
-* User Story 5 List fields
-* User Story 15 Assign guides to pets
-* User Story 21 List assigned pets
+* User Story 2 Create categories (Administrator)
+* User Story 3 List categories (Administrator)
+* User Story 4 Create fields (Administrator)
+* User Story 5 List fields (Administrator)
+* User Story 15 Assign guides to pets (Owner)
+* User Story 21 List assigned pets (Guide)
 
