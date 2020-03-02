@@ -194,6 +194,15 @@ Create a report with a negative score.
 
 
 ## User Story 19
+As a Jugde, I want to be able to see a table with all the tournaments where I have to write reports so that I can know in which tournaments I have to write reports.
+
+### A positive case
+The list only shows the tournaments where the logged judge have to write reports.
+
+### A negative case
+The list only shows all the tournaments of the system.
+
+## User Story 20
 As a Jugde, I want to be able to see a list with my reports  so that I can manage easily all the reports that I have made.
 
 ### A positive case
@@ -203,7 +212,7 @@ The list only shows the reports that the jugde has made.
 The list only shows all the reports of the system.
 
 
-## User Story 20
+## User Story 21
 As a Guide, I want to be able to see a list with the pets that I have been assigned so that I can know the data of the pets that I train.
 
 ### A positive case
@@ -213,7 +222,7 @@ The list only shows the pets assigned to the guide.
 The list shows pets that are not assigned to the guide.
 
 
-## User Story 21
+## User Story 22
 As a Guide, I want to be able to see a list with the reports of the pets that I have assigned to me so that I can know the rating of the pets that I train.
 
 ### A positive case
