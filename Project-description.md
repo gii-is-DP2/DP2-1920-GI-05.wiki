@@ -38,8 +38,17 @@ Create a category with a new name.
 ### A negative case
 Create a category with a name equal to a category that already exists in the system.
 
-
 ## User Story 3
+As an Administrator, I want to be able to list all the categories of the system so that I can manage the categories of the system.
+
+### A positive case
+The list shows all categories of the system.
+
+### A negative case
+The list does not show all categories of the system.
+
+
+## User Story 4
 As an Administrator, I want to be able to create fields for the tournaments so that we can have more variety to do the tournaments.
 
 ### A positive case
@@ -49,7 +58,7 @@ Create a field with valid data.
 Create a field with a name equal to a field that already exists in the system.
 
 
-## User Story 4
+## User Story 5
 As an Administrator, I want to add a field to a tournament, so that contestants know what kind of obstacles or tests there will be.
 
 ### A positive case
@@ -58,7 +67,7 @@ Add a field to a torunament that does not have a field yet.
 ### A negative case
 Add a field to a tournament that already has an added field.
 
-## User Story 5
+## User Story 6
 As an Administrator, I want to be able to list all the fields of the system so that I can manage the fields of the system.
 
 ### A positive case
@@ -68,14 +77,6 @@ The list shows all fields of the system.
 The list does not show all fields of the system.
 
 
-## User Story 6
-As an Administrator, I want to be able to give the role of “judge” to an user so thatan user can become a judge and can make reports for the tournaments.
-
-### A positive case
-The user is not a judge yet.
-
-### A negative case
-The user is already a judge.
 
 ## User Story 7
 As an Administrator, I want to be able to assign a judge to a tournament so that every tournament have a assigned judge.
