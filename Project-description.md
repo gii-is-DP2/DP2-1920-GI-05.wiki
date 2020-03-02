@@ -1,11 +1,12 @@
 # Summary
 
-The web application will consist of a web page where pet owners will be able to point their pets to tournaments created by the administrators of the website, who are responsible for publishing the information of the tournaments and the fields where they are held, pets can They are assigned to guides so that their owners can request to participate in tournaments and administrators can create judge users so that they can publish the assessment that each participating pet has had in each tournament so that when it has finished a ranking with the three pets with the highest score will be published.# 
+The web application will consist of a web page where pet owners will be able to register their pets to tournaments created by the administrators of the website, who are responsible for publishing the information of the tournaments and the fields where they are held, pets can They are assigned to guides so that their owners can request to participate in tournaments and administrators can create judge users so that they can publish the assessment that each participating pet has had in each tournament so that when it has finished a ranking with the three pets with the highest score will be published. 
 
 
-# New entities involved
+## New entities involved
 
-* Tournamentes
+
+* Tournaments
 * Applications
 * Fields
 * Reports
@@ -13,9 +14,9 @@ The web application will consist of a web page where pet owners will be able to 
 
 ### New roles
 
-Administrator
-Jugde
-Guide
+* Administrator
+* Jugde
+* Guide
 
 
 ## User Story 1 
