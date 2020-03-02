@@ -39,7 +39,7 @@ Create a category with a new name.
 Create a category with a name equal to a category that already exists in the system.
 
 
-User Story 3
+## User Story 3
 As an Administrator, I want to be able to create fields for the tournaments so that we can have more variety to do the tournaments.
 
 ### A positive case
