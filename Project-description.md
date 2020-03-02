@@ -5,11 +5,11 @@ The web application will consist of a web page where pet owners will be able to 
 
 # New entities involved
 
-Tournamentes
-Applications
-Fields
-Reports
-Categories
+* Tournamentes
+* Applications
+* Fields
+* Reports
+* Categories
 
 ### New roles
 
