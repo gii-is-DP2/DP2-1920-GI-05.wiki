@@ -1,1 +1,1 @@
-Welcome to the DP2-1920-GI-05 wiki!
+This is the wiki for the group 5 of the english class of the subject Design and Test 2, the planning of the sprints is on the Product Backlog page. Our project is focused on the extension of the petclinic page relating it to pet tournaments.
