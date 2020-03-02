@@ -4,7 +4,7 @@
 
 The work team will be divided into 2 subgroups, the first consisting of 3 people and the second by 2.
 
-| Member name  | Rol  | Assigned to subgroup  |
+| Member full name  | Rol  | Assigned to subgroup  |
 |---|---|---|
 |  Manuel Ales Rodriguez | Developer  | Number 1º  |
 |  Alejandro Barranco Castro | Developer    | Number 2º |
