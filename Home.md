@@ -1,1 +1,1 @@
-This is the wiki for the group 5 of the english class of the subject Design and Test 2, the planning of the sprints is on the Product Backlog page. Our project is focused on the extension of the petclinic page relating it to pet tournaments.
+This is the wiki for the group 5 of the english class of the subject Design and Test 2, the planning of the sprints is on the Product Backlog page. Our project is focused on an extension of the petclinic page relating it to pet tournaments.
