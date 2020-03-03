@@ -9,7 +9,7 @@ Sprint 1 will begin on March 2 and end on March 29. The work team will be divide
 |  Manuel Ales Rodríguez | Developer  | Number 1º  |
 |  Alejandro Barranco Castro | Developer    | Number 2º |
 |  Guillermo Garrido Jiménez | Project Manager  |  Number 1º |
-|   Joaquín González Castellano | Developer    | Number 1º  |
+|   Joaquín González Ruiz| Developer    | Number 1º  |
 |  Juan Manuel Varela Amaya | Developer    |  Number 2º |
 
 ## Stories assigned to subgroup 1 for Sprint 1
@@ -46,7 +46,7 @@ Sprint 2 will begin on Monday, March 30 and end on Sunday, May 10.
 |  Manuel Ales Rodríguez | Developer  | Number  º |
 |  Alejandro Barranco Castro | Developer    | Number º |
 |  Guillermo Garrido Jiménez | Project Manager  |  Number º|
-|   Joaquín González Castellano | Developer    | Number º  |
+|   Joaquín González Ruiz| Developer    | Number º  |
 |  Juan Manuel Varela Amaya | Developer    |  Number º |
 
 ## Stories assigned to subgroup 1 for Sprint 2
@@ -72,7 +72,7 @@ Sprint 3 will begin on Monday, May 11, will end on Saturday, June 4.
 |  Manuel Ales Rodríguez | Developer  | Number  º |
 |  Alejandro Barranco Castro | Developer    | Number º |
 |  Guillermo Garrido Jiménez | Project Manager  |  Number º|
-|   Joaquín González Castellano | Developer    | Number º  |
+|   Joaquín González Ruiz| Developer    | Number º  |
 |  Juan Manuel Varela Amaya | Developer    |  Number º |
 
 
