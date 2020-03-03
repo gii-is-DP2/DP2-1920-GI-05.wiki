@@ -18,6 +18,8 @@ The web application will consist of a web page where pet owners will be able to 
 * Jugde
 * Guide
 
+**Pets and Owners are the old entities & roles involved in the project**
+
 
 ## User Story 1 
 As an Administrator, I want to be able to create a tournament so that the owners users can apply for participe in new tournaments .
