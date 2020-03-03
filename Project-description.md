@@ -92,7 +92,7 @@ The tournament already has an assigned judge.
 
 
 ## User Story 8
-As an Administrator, I want to be able to list applications so that I can manage the applications for the  users that apply for participate in a specific tournament.
+As an Administrator, I want to be able to list applications so that I can manage the applications for the  users that apply to a specific tournament.
 
 ### A positive case
 The list shows the applications sent for a specific tournament.
@@ -101,7 +101,7 @@ The list shows the applications sent for a specific tournament.
 The list shows the applications sent for several tournaments.
 
 ## User Story 9
-As an Administrator, I want to be able to accept or reject applications so that users who have sent a request are informed of their participation in a tournament.
+As an Administrator, I want to be able to accept or reject applications so users who have sent a request are informed of their participation in a tournament.
 
 ### A positive case
 The administrator change the status of the application from pending to accepted.
@@ -121,7 +121,7 @@ The ranking shows the three pets with the highest score but no report has been m
 
 
 ## User Story 11
-As an Administrator, I want to be able to see a list of the all the tournaments of the system so that I can manage easily all the tournaments of the systemt. 
+As an Administrator, I want to be able to see a list of all the the tournaments of the system so I can manage easily all the tournaments of the system. 
 
 ### A positive case
 The list shows all tournaments of the system.
@@ -140,7 +140,7 @@ The list shows all tournaments of the system.
 
 
 ## User Story 13
-As an Owner, I want to be able to register my pet on a tournament so that my pet can participates on a tournament.
+As an Owner, I want to be able to register my pet on a tournament so that my pet can participate on a tournament.
 
 ### A positive case
 Register a pet with a new identifier.
@@ -178,7 +178,7 @@ It shows a list of reports of a tournament that has not yet finished
 
 
 ## User Story 17
-As an Owner, I want to see a list of the reports of my pets so that so that I can see the rating that they had got in the past tournaments.
+As an Owner, I want to see a list of the reports of my pets so that so that I can see the rating that they had in the past tournaments.
 
 ### A positive case
 The list shows the reports of the pets that the owner has registered in the system
@@ -187,7 +187,7 @@ The list shows the reports of the pets that the owner has registered in the syst
 The list shows the reports of other pets that the owner has not registered.
 
 ## User Story 18
-As a Jugde, I want to be able to create a report to a pet that participated in a tournament so that I can publish the score that a pet obtained.
+As a Jugde, I want to be able to create a report of a pet that participated in a tournament so that I can publish the score a pet has obtained.
 
 ### A positive case
 Create a report with valid ticket and data.
