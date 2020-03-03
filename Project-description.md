@@ -23,13 +23,13 @@ The web application will consist of a web page where pet owners will be able to 
 
 
 ## User Story 1 
-As an Administrator, I want to be able to create a tournament so that the owners users can apply for participe in new tournaments .
+As an Administrator, I want to be able to create a tournament so the owners can apply participate in new tournaments .
 
 ### A positive case
 Create a tournament with valid dates and data.
 
 ### A negative case
-Create a tournament with a start date past to the current date.
+Create a tournament with a start date past the current date.
 
 
 ## User Story 2
@@ -42,7 +42,7 @@ Create a category with a new name.
 Create a category with a name equal to a category that already exists in the system.
 
 ## User Story 3
-As an Administrator, I want to be able to list all the categories of the system so that I can manage the categories of the system.
+As an Administrator, I want to be able to list all the categories of the system so I can manage the categories of the system.
 
 ### A positive case
 The list shows all categories of the system.
@@ -52,7 +52,7 @@ The list does not show all categories of the system.
 
 
 ## User Story 4
-As an Administrator, I want to be able to create fields for the tournaments so that we can have more variety to do the tournaments.
+As an Administrator, I want to be able to create fields for the tournaments so that we can have more variety in the tournaments.
 
 ### A positive case
 Create a field with valid data.
@@ -62,7 +62,7 @@ Create a field with a name equal to a field that already exists in the system.
 
 
 ## User Story 5
-As an Administrator, I want to add a field to a tournament, so that contestants know what kind of obstacles or tests there will be.
+As an Administrator, I want to add a field to a tournament, so that participants know what kind of obstacles or tests there will be.
 
 ### A positive case
 Add a field to a torunament that does not have a field yet.
@@ -71,7 +71,7 @@ Add a field to a torunament that does not have a field yet.
 Add a field to a tournament that already has an added field.
 
 ## User Story 6
-As an Administrator, I want to be able to list all the fields of the system so that I can manage the fields of the system.
+As an Administrator, I want to be able to list all the fields of the system so I can manage the fields of the system.
 
 ### A positive case
 The list shows all fields of the system.
@@ -82,13 +82,13 @@ The list does not show all fields of the system.
 
 
 ## User Story 7
-As an Administrator, I want to be able to assign a judge to a tournament so that every tournament have a assigned judge.
+As an Administrator, I want to be able to assign a judge to a tournament so that every tournament have an assigned judge.
 
 ### A positive case
-The tournament does not have assigned a judge yet.
+The tournament does not have an assigned judge yet.
 
 ### A negative case
-The tournament does have already assigned a judge.
+The tournament already has an assigned judge.
 
 
 ## User Story 8
