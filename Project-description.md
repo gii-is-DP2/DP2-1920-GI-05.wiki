@@ -11,6 +11,7 @@ The web application will consist of a web page where pet owners will be able to 
 * Fields
 * Reports
 * Categories
+* Rankings
 
 ### New roles
 
