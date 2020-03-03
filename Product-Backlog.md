@@ -22,7 +22,9 @@ Sprint 1 will begin on March 2 and end on March 29. The work team will be divide
 * User Story 12 List active tournaments (Owner)
 * User Story 13 Create applications (Owner)
 * User Story 14 List applications (Owner)
-* User Story 19 List assigned tournaments (Jugde)
+* User Story 15 Assign guides to pets (Owner)
+
+
 
 ## Stories assigned to subgroup 2 for Sprint 1
 
@@ -30,7 +32,7 @@ Sprint 1 will begin on March 2 and end on March 29. The work team will be divide
 * User Story 3 List categories (Administrator)
 * User Story 4 Create fields (Administrator)
 * User Story 5 List fields (Administrator)
-* User Story 15 Assign guides to pets (Owner)
+* User Story 6 Add a field to a tournament (Administrator)
 * User Story 21 List assigned pets (Guide)
 
 # User stories planification for Sprint 2
@@ -50,7 +52,8 @@ Sprint 2 will begin on Monday, March 30 and end on Sunday, May 10.
 ## Stories assigned to subgroup 1 for Sprint 2
 
 * User Story 18 Create a report (Jugde)
-* User Story 20 List the reports that I have made (Judge)
+* User Story 19 List assigned tournaments (Jugde)
+
 
 
 ## Stories assigned to subgroup 2 for Sprint 2
@@ -76,6 +79,7 @@ Sprint 3 will begin on Monday, May 11, will end on Saturday, June 4.
 ## Stories assigned to subgroup 1 for Sprint 3
 
 * User Story 10 Make a ranking for a tournament (Administrator)
+* User Story 20 List the reports that I have made (Judge)
 
 ## Stories assigned to subgroup 2 for Sprint 3
 
