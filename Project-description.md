@@ -129,29 +129,28 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td ><strong>A positive test case</strong></td>    
           <td>The administrator change the status of the application from pending to accepted.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>TThe administrator add a rejected reason, but the status still in pending.</td>  </tr>
+          <td>The administrator add a rejected reason, but the status still in pending.</td>  </tr>
 </table>
 
 
 <table>
   <tr>    <th colspan="2"> User Story 10 </th>  </tr>
-  <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to use the mean score of the reports to make the ranking from a tournament so that I can make the ranking of a tournament.</td>  </tr>
-  <tr>  </tr>  <tr>   </tr>
-  <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>The ranking shows the three pets with the highest score if all the pets have been made a report</td>  </tr>
-  <tr>    <td><strong>A negative test case</strong></td>        
-          <td>The ranking shows the three pets with the highest score but no report has been made yet</td>  </tr>
-</table>
-
-
-<table>
-  <tr>    <th colspan="2"> User Story 11 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to see a list of all the the tournaments of the system so I can manage easily all the tournaments of the system. </td>  </tr>
   <tr>  </tr>  <tr>   </tr>
     <tr>    <td ><strong>A positive test case</strong></td>    
           <td>The list shows all tournaments of the system.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
           <td>The list show all past tournaments of the system.</td>  </tr>
+</table>
+
+<table>
+  <tr>    <th colspan="2"> User Story 11 </th>  </tr>
+  <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to use the mean score of the reports to make the ranking from a tournament so that I can make the ranking of a tournament.</td>  </tr>
+  <tr>  </tr>  <tr>   </tr>
+  <tr>    <td ><strong>A positive test case</strong></td>    
+          <td>The ranking shows the three pets with the highest score if all the pets have been made a report</td>  </tr>
+  <tr>    <td><strong>A negative test case</strong></td>        
+          <td>The ranking shows the three pets with the highest score but no report has been made yet</td>  </tr>
 </table>
 
 
