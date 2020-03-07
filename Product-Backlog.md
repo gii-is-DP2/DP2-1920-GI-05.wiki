@@ -18,7 +18,7 @@ Sprint 1 will begin on March 2 and end on March 29. The work team will be divide
 * User Story 7 Assign judges to tournaments (Administrator)
 * User Story 8 List all applications (Administrator) 
 * User Story 9 Update applications (Administrator) 
-* User Story 11 List all tournaments (Administrator)
+* User Story 10 List all tournaments (Administrator)
 * User Story 12 List active tournaments (Owner)
 * User Story 13 Create applications (Owner)
 * User Story 14 List applications (Owner)
@@ -78,7 +78,7 @@ Sprint 3 will begin on Monday, May 11, will end on Saturday, June 4.
 
 ## Stories assigned to subgroup 1 for Sprint 3
 
-* User Story 10 Make a ranking for a tournament (Administrator)
+* User Story 11 Make a ranking for a tournament (Administrator)
 * User Story 20 List the reports that I have made (Judge)
 
 ## Stories assigned to subgroup 2 for Sprint 3
