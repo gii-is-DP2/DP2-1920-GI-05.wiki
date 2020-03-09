@@ -29,7 +29,7 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to create a tournament so the owners can apply participate in new tournaments.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
   <tr>    <td ><strong>A positive test case</strong></td>     
-          <td>Create a tournament with valid dates and data.</td>  </tr>
+          <td>Create a tournament with valid start date, end date and a new name.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>    
           <td>Create a tournament with a start date past the current date.</td>  </tr>
 </table>
@@ -62,9 +62,9 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to create fields for the tournaments so that we can have more variety in the tournaments.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
   <tr>    <td ><strong>A positive test case</strong></td>     
-          <td>Create a field with valid data.</td>  </tr>
+          <td>Create a field with valid mapURL and a new name.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>    
-          <td>Create a field with a name equal to a field that already exists in the system.</td>  </tr>
+          <td>Create a field with a mapURL that is not a URL.</td>  </tr>
 </table>
 
 
@@ -138,7 +138,7 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to see a list of all the the tournaments of the system so I can manage easily all the tournaments of the system. </td>  </tr>
   <tr>  </tr>  <tr>   </tr>
     <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>The list shows all tournaments of the system.</td>  </tr>
+          <td>The list is empty where there are not tournaments in the system.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
           <td>The list show all past tournaments of the system.</td>  </tr>
 </table>
@@ -150,7 +150,7 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td ><strong>A positive test case</strong></td>    
           <td>The ranking shows the three pets with the highest score if all the pets have been made a report</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>The ranking shows the three pets with the highest score but no report has been made yet</td>  </tr>
+          <td>The ranking shows the three pets with the highest score but no report has been made for those pets yet</td>  </tr>
 </table>
 
 
@@ -161,7 +161,7 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td ><strong>A positive test case</strong></td>    
           <td>The list only shows tournaments that have not finished yet.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>The list shows all tournaments of the system.</td>  </tr>
+          <td>The list shows the tournaments whose end date is past.</td>  </tr>
 </table>
 
 
@@ -170,9 +170,9 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to be able to register my pet on a tournament so that my pet can participate on a tournament.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
   <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>Register a pet with a new identifier.</td>  </tr>
+          <td>Register a pet with a past birthDate and a new name.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>Register a pet with a old identifier.</td>  </tr>
+          <td>Register a pet with a old name and a future birthDate.</td>  </tr>
 </table>
 
 
@@ -183,7 +183,7 @@ The web application will consist of a web page where pet owners will be able to 
  <tr>    <td ><strong>A positive test case</strong></td>    
           <td>The list only shows the applications made by the owner for the pets that the owner has registered.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>The list shows pet requests that the owner has not registered.</td>  </tr>
+          <td>The list shows pet applications that the logged owner has not registered.</td>  </tr>
 </table>
 
 
@@ -225,7 +225,7 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td colspan="2" rowspan="3">As a Jugde, I want to be able to create a report of a pet that participated in a tournament so that I can publish the score a pet has obtained.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
  <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>Create a report with valid ticket and data.</td>  </tr>
+          <td>Create a report with valid ticket and a score beetween 0 and 100.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
           <td>Create a report with a negative score.</td>  </tr>
 </table>
