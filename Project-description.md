@@ -31,7 +31,7 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td ><strong>A positive test case</strong></td>     
           <td>Create a tournament with valid start date, end date and a new name.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>    
-          <td>Create a tournament with a start date past the current date.</td>  </tr>
+          <td>Create a tournament with a start date after the current date.</td>  </tr>
 </table>
 
 
