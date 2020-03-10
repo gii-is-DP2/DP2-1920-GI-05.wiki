@@ -132,19 +132,9 @@ The web application will consist of a web page where pet owners will be able to 
           <td>The list show all past tournaments of the system.</td>  </tr>
 </table>
 
+
 <table>
   <tr>    <th colspan="2"> User Story 11 </th>  </tr>
-  <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to use the mean score of the reports to make the ranking from a tournament so that I can make the ranking of a tournament.</td>  </tr>
-  <tr>  </tr>  <tr>   </tr>
-  <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>The ranking shows the three pets with the highest score if all the pets have been made a report</td>  </tr>
-  <tr>    <td><strong>A negative test case</strong></td>        
-          <td>The ranking shows the three pets with the highest score but no report has been made for those pets yet</td>  </tr>
-</table>
-
-
-<table>
-  <tr>    <th colspan="2"> User Story 12 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to be able to see a list of the active tournaments so that I can know which tournaments can I apply for.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>  
   <tr>    <td ><strong>A positive test case</strong></td>    
@@ -155,7 +145,7 @@ The web application will consist of a web page where pet owners will be able to 
 
 
 <table>
-  <tr>    <th colspan="2"> User Story 13 </th>  </tr>
+  <tr>    <th colspan="2"> User Story 12 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to be able to register my pet on a tournament so that my pet can participate on a tournament.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
   <tr>    <td ><strong>A positive test case</strong></td>    
@@ -166,7 +156,7 @@ The web application will consist of a web page where pet owners will be able to 
 
 
 <table>
-  <tr>    <th colspan="2"> User Story 14 </th>  </tr>
+  <tr>    <th colspan="2"> User Story 13 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to see a list of the applications that I have sent for my pets so that I can check the status of the applications that I have made.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
  <tr>    <td ><strong>A positive test case</strong></td>    
@@ -177,7 +167,7 @@ The web application will consist of a web page where pet owners will be able to 
 
 
 <table>
-  <tr>    <th colspan="2"> User Story 15 </th>  </tr>
+  <tr>    <th colspan="2"> User Story 14 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to assign a guide to my pet so that my pet is available to participate on a tournament.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
  <tr>    <td ><strong>A positive test case</strong></td>    
@@ -188,7 +178,7 @@ The web application will consist of a web page where pet owners will be able to 
 
 
 <table>
-  <tr>    <th colspan="2"> User Story 16 </th>  </tr>
+  <tr>    <th colspan="2"> User Story 15 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to be able to have access to the reports when the tournament has finished so that I can know my pet’s rating.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
  <tr>    <td ><strong>A positive test case</strong></td>    
@@ -199,13 +189,24 @@ The web application will consist of a web page where pet owners will be able to 
 
 
 <table>
-  <tr>    <th colspan="2"> User Story 17 </th>  </tr>
+  <tr>    <th colspan="2"> User Story 16 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to see a list of the reports of my pets so that so that I can see the rating that they had in the past tournaments.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
  <tr>    <td ><strong>A positive test case</strong></td>    
           <td>The list shows the reports of the pets that the owner has registered in the system</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
           <td>The list shows the reports of other pets that the owner has not registered.</td>  </tr>
+</table>
+
+
+<table>
+  <tr>    <th colspan="2"> User Story 17 </th>  </tr>
+  <tr>    <td colspan="2" rowspan="3">As an Judge, I want to be able to use the mean score of the reports to make the ranking from a tournament so that I can make the ranking of a tournament.</td>  </tr>
+  <tr>  </tr>  <tr>   </tr>
+  <tr>    <td ><strong>A positive test case</strong></td>    
+          <td>The ranking shows the three pets with the highest score if all the pets have been made a report</td>  </tr>
+  <tr>    <td><strong>A negative test case</strong></td>        
+          <td>The ranking shows the three pets with the highest score but no report has been made for those pets yet</td>  </tr>
 </table>
 
 
@@ -230,7 +231,7 @@ The web application will consist of a web page where pet owners will be able to 
           <td>The list only shows all the tournaments of the system.</td>  </tr>
 </table>
 
-
+ 
 <table>
   <tr>    <th colspan="2"> User Story 20 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As a Jugde, I want to be able to see a list with my reports  so that I can manage easily all the reports that I have made.</td>  </tr>
