@@ -78,9 +78,9 @@ Sprint 3 will begin on Monday, May 11, will end on Saturday, June 4.
 
 ## Stories assigned to subgroup 1 for Sprint 3
 
-* User Story 11 Make a ranking for a tournament (Administrator)
+* User Story 18 Make a ranking for a tournament (Jugde)
 * User Story 20 List the reports that I have made (Judge)
 
 ## Stories assigned to subgroup 2 for Sprint 3
 
-* User Story 17 List the rankings of my pets (Owner)
+* User Story 22 List the rankings of a tournament (Users)
