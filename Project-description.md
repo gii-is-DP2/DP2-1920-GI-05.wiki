@@ -80,17 +80,6 @@ The web application will consist of a web page where pet owners will be able to 
 
 
 <table>
-  <tr>    <th colspan="2"> User Story 5 </th>  </tr>
-  <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to add a field to a tournament, so that participants know what kind of obstacles or tests there will be.</td>  </tr>
-  <tr>  </tr>  <tr>   </tr>
-  <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>Add a field to a torunament that does not have a field yet.</td>  </tr>
-  <tr>    <td><strong>A negative test case</strong></td>        
-          <td>Add a field to a tournament that already has an added field.</td>  </tr>
-</table>
-
-
-<table>
   <tr>    <th colspan="2"> User Story 6 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to list all the fields of the system so I can manage the fields of the system.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
