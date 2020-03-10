@@ -264,6 +264,15 @@ The web application will consist of a web page where pet owners will be able to 
           <td>The list shows reports of pets that are not assigned to the guide.</td>  </tr>
 </table>
 
+<table>
+  <tr>    <th colspan="2"> User Story 23 </th>  </tr>
+  <tr>    <td colspan="2" rowspan="3">As an User, I want to be able to see the ranking of a tournament so that I can know the rating of the pets.</td>  </tr>
+  <tr>  </tr>  <tr>   </tr>
+ <tr>    <td ><strong>A positive test case</strong></td>    
+          <td>The list only shows reports of the pets assigned to the guide.</td>  </tr>
+  <tr>    <td><strong>A negative test case</strong></td>        
+          <td>The list shows reports of pets that are not assigned to the guide.</td>  </tr>
+</table>
 
 
 
