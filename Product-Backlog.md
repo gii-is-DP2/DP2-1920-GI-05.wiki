@@ -28,7 +28,6 @@ Sprint 1 will begin on March 2 and end on March 29. The work team will be divide
 * User Story 4 Create fields (Administrator)
 * User Story 5 Add a field to a tournament (Administrator)
 * User Story 6 List fields (Administrator)
-
 * User Story 14 List applications (Owner)
 
 
