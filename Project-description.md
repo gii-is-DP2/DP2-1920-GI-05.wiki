@@ -108,7 +108,7 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td ><strong>A positive test case</strong></td>    
           <td>When you are authenticated as an Admin, you try to access the list of applications.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>When you are authenticated as an Owner, you try to access the list of applications and access is denied.</td>  </tr>
+          <td>When you are authenticated as an Owner, you try to access the list of all applications and access is denied.</td>  </tr>
 </table>
 
 
