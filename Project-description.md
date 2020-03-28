@@ -117,9 +117,9 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to accept or reject applications so users who have sent a request are informed of their participation in a tournament.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
   <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>The administrator change the status of the application from pending to accepted.</td>  </tr>
+          <td>When you are authenticated as an Admin, you try to update the application for the pet named "Garles" changing the application status to "ACCEPTED"</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>The administrator add a rejected reason, but the status still in pending.</td>  </tr>
+          <td>When you are authenticated as an Admin, you try to update the application for the pet named "Joor" changing the application status to "REJECTED", it returns to the form due to you need to write a reason for rejection.</td>  </tr>
 </table>
 
 
@@ -128,9 +128,9 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td colspan="2" rowspan="3">As an Administrator, I want to be able to see a list of all the the tournaments of the system so I can manage easily all the tournaments of the system. </td>  </tr>
   <tr>  </tr>  <tr>   </tr>
   <tr>   <td ><strong>A positive test case</strong></td>     
-         <td>When you are authenticated as an Admin, you try to access the list of fields.</td>  </tr>
+         <td>When you are authenticated as an Admin, you try to access the list of tournaments.</td>  </tr>
   <tr>   <td><strong>A negative test case</strong></td>    
-         <td>When you are authenticated as an Guide, you try to access the list of fields and access is denied.</td>  </tr>
+         <td>When you are authenticated as an Guide, you try to access the list of tournaments and access is denied.</td>  </tr>
 </table>
 
 
@@ -151,9 +151,9 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to be able to register my pet on a tournament so that my pet can participate on a tournament.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
   <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>Register a pet with a past birthDate and a new name.</td>  </tr>
+          <td>When you are authenticated as an Owner , you try to register a pet with a name "Toby", pet type "Bird" and birth date "20/12/2014 to the tournament "Bird Race 2014" with pet type "Bird".</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>Register a pet with a old name and a future birthDate.</td>  </tr>
+          <td>When you are authenticated as an Owner , you try to register a pet with a name "Marlen", pet type "Cat" and birth date "20/12/2014 to the tournament "Bird Race 2014" with pet type "Bird", it returns to the form due to pet type are no equal.</td>  </tr>
 </table>
 
 
@@ -161,10 +161,9 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <th colspan="2"> User Story 13 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to see a list of the applications that I have sent for my pets so that I can check the status of the applications that I have made.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
- <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>The list only shows the applications made by the owner for the pets that the owner has registered.</td>  </tr>
+          <td>When you are authenticated as an Owner , you try access the list of applications that you has already made for your pets.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>The list shows pet applications that the logged owner has not registered.</td>  </tr>
+          <td>When you are authenticated as an Judge, you try to list all the applications and access is denied.</td>  </tr>
 </table>
 
 
@@ -173,19 +172,19 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to assign a guide to my pet so that my pet is available to participate on a tournament.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
  <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>A guide is assigned to the pet that does not have a guide assigned before</td>  </tr>
+          <td>When you are authenticated as an Owner , you have your pet with a name "Toby", pet type "Bird", birth date "20/12/2014 and you updates his data assigning it a guide with last name "James".</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>The pet already has a guide assigned</td>  </tr>
+          <td>When you are authenticated as an Owner , you have two pets with a name "Toby" and "Gonzo", you assigns a guide to Gonzo and tries to changes his name to Toby so it returns to the form due to duplicated name.</td>  </tr>
 </table>
 
 <table>
   <tr>    <th colspan="2"> User Story 15 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to see a list of the reports of my pets so that so that I can see the rating that they had in the past tournaments.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
- <tr>    <td ><strong>A positive test case</strong></td>    
-          <td>The list shows the reports of the pets that the owner has registered in the system</td>  </tr>
+  <tr>    <td ><strong>A positive test case</strong></td>    
+          <td>When you are authenticated as an Owner, you try to access the list of the reports of your pets.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
-          <td>The list shows the reports of other pets that the owner has not registered.</td>  </tr>
+          <td>When you are authenticated as an Judge, you try to access the list of reports of the pets of a owner and access is denied.</td>  </tr>
 </table>
 
 
