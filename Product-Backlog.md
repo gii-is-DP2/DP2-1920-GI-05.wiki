@@ -50,13 +50,13 @@ Sprint 2 will begin on Monday, March 30 and end on Sunday, May 10.
 
 * User Story 9 Update applications (Administrator)
 * User Story 13 Create applications (Owner) 
-* User Story 18 Create a report (Jugde)
+* User Story 15 Assign guides to pets (Owner)
 * User Story 19 List assigned tournaments (Jugde)
 
 ## Stories assigned to subgroup 2 for Sprint 2
 
-* User Story 15 Assign guides to pets (Owner)
 * User Story 16 List the reports of my pets (Owner)
+* User Story 18 Create a report (Jugde)
 * User Story 20 List assigned pets (Guide)
 
 
