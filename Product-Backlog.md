@@ -42,8 +42,8 @@ Sprint 2 will begin on Monday, March 30 and end on Sunday, May 10.
 |---|---|---|
 |  Manuel Ales Rodríguez | Developer  | Number  º |
 |  Alejandro Barranco Castro | Developer    | Number º |
-|  Guillermo Garrido Jiménez | Project Manager  |  Number º|
-|   Joaquín González Ruiz| Developer    | Number º  |
+|  Guillermo Garrido Jiménez | Project Manager  |  Number º 1|
+|   Joaquín González Ruiz| Developer    | Number º 1|
 |  Juan Manuel Varela Amaya | Developer    |  Number º |
 
 ## Stories assigned to subgroup 1 for Sprint 2
