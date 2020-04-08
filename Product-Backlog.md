@@ -19,7 +19,7 @@ Sprint 1 will begin on March 2 and end on March 29. The work team will be divide
 * User Story 7 Assign judges to tournaments (Administrator)
 * User Story 8 List all applications (Administrator) 
 * User Story 10 List all tournaments (Administrator)
-* User Story 12 List active tournaments (Owner)
+* User Story 11 List active tournaments (Owner)
 
 
 
