@@ -161,6 +161,7 @@ The web application will consist of a web page where pet owners will be able to 
   <tr>    <th colspan="2"> User Story 13 </th>  </tr>
   <tr>    <td colspan="2" rowspan="3">As an Owner, I want to see a list of the applications that I have sent for my pets so that I can check the status of the applications that I have made.</td>  </tr>
   <tr>  </tr>  <tr>   </tr>
+<tr> <td ><strong>A positive test case</strong></td>    
           <td>When you are authenticated as an Owner , you try access the list of applications that you has already made for your pets.</td>  </tr>
   <tr>    <td><strong>A negative test case</strong></td>        
           <td>When you are authenticated as an Judge, you try to list all the applications and access is denied.</td>  </tr>
